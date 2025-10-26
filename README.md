@@ -133,9 +133,3 @@ print("Predicted Urdu Text:", pred_label[0])
 ### 📜 License
 
 This project is released under the **MIT License**. You are free to use, modify, and distribute it with proper credit to the author.
-
----
-
-If you want, I can **also generate this as a ready-to-upload `README.md` file** with proper Markdown formatting and example images for GitHub.
-
-Do you want me to do that?
